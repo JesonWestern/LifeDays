@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+
+# 本地产物 / 签名材料，不入库
+/dist/
+/keystore.properties
+*.jks
+*.keystore
+
+# uiautomator 抓取的界面转储，仅用于本地调试
+/screenshots/*.xml
